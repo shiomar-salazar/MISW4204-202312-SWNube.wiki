@@ -1,6 +1,6 @@
 Welcome to the MISW4204-202312-SWNube wiki!
 
-## Equipo 6
+## Equipo 16
 
 ## Integrantes:
 
