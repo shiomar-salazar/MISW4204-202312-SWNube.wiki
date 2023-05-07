@@ -14,9 +14,6 @@ https://documenter.getpostman.com/view/5238096/2s93Y5Nef1
 
 
 ### Video de Sustentación:
+https://uniandes-edu-co.zoom.us/rec/share/M2IcG8GeREgB2xVtD3oNEd8AG19DX5q-ID4nEb94b0XsDzIcP-8nyWuN5VFflXc7.3GjGJMNEn11-KQoN
 
-
-
-
-
-
+Código de acceso: piyUp#2Y
