@@ -1,4 +1,4 @@
-# Documentos Entrega 2
+# Documentos Entrega 3
 
 ### Documento de Arquitectura:
 [Proyecto.1.entrega.3.-.Arquitectura.conclusiones.y.consideraciones.pdf](https://github.com/shiomar-salazar/MISW4204-202312-SWNube/files/11415068/Proyecto.1.entrega.3.-.Arquitectura.conclusiones.y.consideraciones.pdf)
