@@ -10,7 +10,7 @@
 https://documenter.getpostman.com/view/5238096/2s93Y5Nef1
 
 ### Presentacion de la demostracion:
-[Presentación_Entrega3.pptx](https://github.com/shiomar-salazar/MISW4204-202312-SWNube/files/11415061/Presentacion_Entrega3.pptx)
+[Presentación_Entrega3.pptx](https://github.com/shiomar-salazar/MISW4204-202312-SWNube/files/11415187/Presentacion_Entrega3.pptx)
 
 
 ### Video de Sustentación:
